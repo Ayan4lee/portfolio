@@ -33,6 +33,12 @@
   border:0;
   filter:drop-shadow(0 20px 28px rgba(0,0,0,.22));
 }
+.portrait-orbit{
+  z-index:2;
+}
+.hero-portrait img{
+  z-index:1;
+}
 @media(max-width:991px){
   .hero-portrait img{width:310px;height:380px}
 }
