@@ -41,7 +41,7 @@
 }
 .hero-portrait img{
   z-index:4;
-  margin-bottom:-2px;
+  transform:translateY(50px);
 }
 .portrait-orbit{
   display:none;
@@ -51,11 +51,16 @@
   object-fit:contain;
   object-position:center bottom;
 }
+.hero:after{
+  bottom:-25px;
+}
 @media(max-width:991px){
-  .hero-portrait img{width:340px;height:430px}
+  .hero-portrait img{width:340px;height:430px;transform:translateY(30px)}
+  .hero:after{bottom:-15px}
 }
 @media(max-width:767px){
-  .hero-portrait img{width:270px;height:340px}
+  .hero-portrait img{width:270px;height:340px;transform:translateY(25px)}
+  .hero:after{bottom:-12px}
 }
 /* --- skills page --- */
 .level-learning{background:#fff4de;color:#8a5a00;border:1px dashed #e8a23a}[data-theme="dark"] .level-learning{background:#3a2f14;color:#f2c879}
