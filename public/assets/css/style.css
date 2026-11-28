@@ -22,22 +22,22 @@
 .navbar .nav-link{padding-left:.7rem;padding-right:.7rem;font-size:.92rem}
 .nav-link:focus-visible,.btn:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .admin-sidebar a{display:block}
-/* Profile portrait: crop the tall PNG into a consistent circular frame. */
+/* Keep the portrait outside the orbit at the top and align it at the bottom. */
 .hero-portrait img{
   width:390px;
-  height:390px;
+  height:455px;
   max-height:none;
-  border-radius:50%;
-  object-fit:cover;
-  object-position:center 18%;
-  border:8px solid rgba(255,255,255,.12);
-  box-shadow:0 22px 38px rgba(0,0,0,.28);
+  border-radius:0;
+  object-fit:contain;
+  object-position:center bottom;
+  border:0;
+  filter:drop-shadow(0 20px 28px rgba(0,0,0,.22));
 }
 @media(max-width:991px){
-  .hero-portrait img{width:310px;height:310px}
+  .hero-portrait img{width:310px;height:380px}
 }
 @media(max-width:767px){
-  .hero-portrait img{width:270px;height:270px;border-width:6px}
+  .hero-portrait img{width:270px;height:310px}
 }
 /* --- skills page --- */
 .level-learning{background:#fff4de;color:#8a5a00;border:1px dashed #e8a23a}[data-theme="dark"] .level-learning{background:#3a2f14;color:#f2c879}
