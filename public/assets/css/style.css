@@ -44,7 +44,7 @@
   transform:translateY(50px);
 }
 .portrait-orbit{
-  display:none;
+  display:none !important;
 }
 .hero-portrait img{
   width:420px;
