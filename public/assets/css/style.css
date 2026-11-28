@@ -25,7 +25,7 @@
 /* Display the portrait as a clean cutout, aligned to the bottom like the mockup. */
 .hero-portrait img{
   width:390px;
-  height:455px;
+  height:500px;
   max-height:none;
   border-radius:0;
   object-fit:contain;
@@ -33,21 +33,29 @@
   border:0;
   filter:drop-shadow(0 20px 28px rgba(0,0,0,.22));
 }
+.hero:after{
+  z-index:2;
+}
+.hero-grid{
+  z-index:3;
+}
+.hero-portrait img{
+  z-index:4;
+  margin-bottom:-2px;
+}
 .portrait-orbit{
   display:none;
 }
 .hero-portrait img{
-  z-index:1;
   width:420px;
-  height:455px;
   object-fit:contain;
   object-position:center bottom;
 }
 @media(max-width:991px){
-  .hero-portrait img{width:340px;height:380px}
+  .hero-portrait img{width:340px;height:430px}
 }
 @media(max-width:767px){
-  .hero-portrait img{width:270px;height:310px}
+  .hero-portrait img{width:270px;height:340px}
 }
 /* --- skills page --- */
 .level-learning{background:#fff4de;color:#8a5a00;border:1px dashed #e8a23a}[data-theme="dark"] .level-learning{background:#3a2f14;color:#f2c879}
