@@ -22,7 +22,7 @@
 .navbar .nav-link{padding-left:.7rem;padding-right:.7rem;font-size:.92rem}
 .nav-link:focus-visible,.btn:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .admin-sidebar a{display:block}
-/* Keep the portrait outside the orbit at the top and align it at the bottom. */
+/* Display the portrait as a clean cutout, aligned to the bottom like the mockup. */
 .hero-portrait img{
   width:390px;
   height:455px;
@@ -34,13 +34,17 @@
   filter:drop-shadow(0 20px 28px rgba(0,0,0,.22));
 }
 .portrait-orbit{
-  z-index:2;
+  display:none;
 }
 .hero-portrait img{
   z-index:1;
+  width:420px;
+  height:455px;
+  object-fit:contain;
+  object-position:center bottom;
 }
 @media(max-width:991px){
-  .hero-portrait img{width:310px;height:380px}
+  .hero-portrait img{width:340px;height:380px}
 }
 @media(max-width:767px){
   .hero-portrait img{width:270px;height:310px}
